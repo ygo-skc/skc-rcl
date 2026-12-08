@@ -8863,10 +8863,10 @@ webidl-conversions@^7.0.0:
   resolved "https://registry.yarnpkg.com/webidl-conversions/-/webidl-conversions-7.0.0.tgz#256b4e1882be7debbf01d05f0aa2039778ea080a"
   integrity sha512-VwddBukDzu71offAQR975unBIGqfKZpM+8ZX6ySk8nYhVoo5CYaZyzt3YBvYtRtO+aoGlqxPg/B87NGVZ/fu6g==
 
-webpack-dev-middleware@8.7.1, webpack-dev-middleware@^8.3.0:
-  version "8.7.1"
-  resolved "https://registry.yarnpkg.com/webpack-dev-middleware/-/webpack-dev-middleware-8.7.1.tgz#c100887a6dba7413b29589ab2a7570f1a43afb00"
-  integrity sha512-YAragnD6ShuWfgmwPZSi8pdajh4daVMRG6tBG13f7+s0Ql9JItfAV2BCERGRp9uOIMGrOlc9s2bPeCk1Mw4ypA==
+webpack-dev-middleware@8.7.4, webpack-dev-middleware@^8.3.0:
+  version "8.7.4"
+  resolved "https://registry.yarnpkg.com/webpack-dev-middleware/-/webpack-dev-middleware-8.7.4.tgz#2000f66212a8a957a516ce5141201159ab5f87d9"
+  integrity sha512-oQqbU/oUkUM9HWG0062z2vb/DoHFq0U6WzOy0QzFmbx3Qc1hR3m/M8GT+T/ucu39+CuVRbEqYuGVNAQZU6Gm0A==
   dependencies:
     memfs "^4.68.2"
     mime-db "^1.54.0"
