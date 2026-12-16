@@ -2854,10 +2854,10 @@
   dependencies:
     "@sinonjs/commons" "^3.0.1"
 
-"@storybook/addon-docs@11.0.5":
-  version "11.0.5"
-  resolved "https://registry.yarnpkg.com/@storybook/addon-docs/-/addon-docs-11.0.5.tgz#e193a68ca784d65a4608bd7f651e50a697a5b7b3"
-  integrity sha512-MANvB0OXJ2sqKGcdX9nDe9Q1rmjSrhg+iQAysaydPDSiKQrs0M0u6xS5hdwcgzBHZcmomlqy+EtrfC4riGKvZw==
+"@storybook/addon-docs@11.0.6":
+  version "11.0.6"
+  resolved "https://registry.yarnpkg.com/@storybook/addon-docs/-/addon-docs-11.0.6.tgz#c6f391f87f1ac30d148faecab9268f6696e998e2"
+  integrity sha512-DI/7vbks1KTszLGNlaBzrNDBSX9//vcdkupFmCsXpSqfFj0HsUWLjceuMa5oWCwAGDIITF9tb0qJILTVOERGfA==
   dependencies:
     "@mdx-js/react" "^3.0.0"
     "@storybook/icons" "^2.0.2"
@@ -2865,10 +2865,10 @@
     react-dom "^18.0.0 || ^19.0.0"
     unplugin "^2.3.5"
 
-"@storybook/addon-links@11.0.5":
-  version "11.0.5"
-  resolved "https://registry.yarnpkg.com/@storybook/addon-links/-/addon-links-11.0.5.tgz#4aa122f3f6918988e99d72e6fd53858f826c8c5f"
-  integrity sha512-OElxm+oOnkjSVAsWQa7CFmp2DUe35S6tgebyCMryhq02OR9Vo/O4a8Oicj/GwH1Iva1x/yw8w1shd7Emgro++Q==
+"@storybook/addon-links@11.0.6":
+  version "11.0.6"
+  resolved "https://registry.yarnpkg.com/@storybook/addon-links/-/addon-links-11.0.6.tgz#89efb7d2eeb1b90d14cd2677f64e90f041148d01"
+  integrity sha512-U3OWj0oFOc+0zPYlQxv0aFYujPmGsJw2C7mQhorIKKDmlK8CZxDPWf5AWYRMwU0RFkYDhhjcQoKv6zBxA39cCQ==
 
 "@storybook/addon-webpack5-compiler-babel@4.0.1":
   version "4.0.1"
@@ -2878,12 +2878,12 @@
     "@babel/core" "^7.26.0"
     babel-loader "^10.0.0"
 
-"@storybook/builder-webpack5@11.0.5":
-  version "11.0.5"
-  resolved "https://registry.yarnpkg.com/@storybook/builder-webpack5/-/builder-webpack5-11.0.5.tgz#915cf87cb4fbf6487b36fde7b6a21074bde183ee"
-  integrity sha512-/cioQq3c6QuRpqTHEeZ3OeiumG11MWfAT6CsS46a4bkoWjPCFPBMlokzOgdtutd3Iypfpkrwf9YBNhjxbwbxMA==
+"@storybook/builder-webpack5@11.0.6":
+  version "11.0.6"
+  resolved "https://registry.yarnpkg.com/@storybook/builder-webpack5/-/builder-webpack5-11.0.6.tgz#2a0a994b3401e5b12e90725c0ce98fbaa8e54af6"
+  integrity sha512-At0e65/a/unkNKtLQytMpDQqTLx7miesssuYL7y/vz9ERJnYO7fZxVZCXB/j3c8rNRbks2tMdP+xakhSHEgvtA==
   dependencies:
-    "@storybook/core-webpack" "11.0.5"
+    "@storybook/core-webpack" "11.0.6"
     case-sensitive-paths-webpack-plugin "^2.4.0"
     cjs-module-lexer "^1.2.3"
     css-loader "^7.1.2"
@@ -2899,10 +2899,10 @@
     webpack-hot-middleware "^2.25.1"
     webpack-virtual-modules "^0.6.0"
 
-"@storybook/core-webpack@11.0.5":
-  version "11.0.5"
-  resolved "https://registry.yarnpkg.com/@storybook/core-webpack/-/core-webpack-11.0.5.tgz#71c349229b9f36d464f4c11288c8cb0d08ffed5f"
-  integrity sha512-XYLaLfnH3E97wCn1LaNWrjtFtFmbH89mKRaenEL77EXd40TsFoO+mbVUgCWXgKyRPDM6bcpwJJEuFqkn176FIQ==
+"@storybook/core-webpack@11.0.6":
+  version "11.0.6"
+  resolved "https://registry.yarnpkg.com/@storybook/core-webpack/-/core-webpack-11.0.6.tgz#c4075eae1b91e77830818552ec40cbc0cfa9d682"
+  integrity sha512-IqsZdB/okSFYYZZKYv93jqpYwpSUmRArTn4YrYA8g/wEE1WgE/ANups4FQsSJVWA3TypzuUKB9XuiqO6fKbrow==
   dependencies:
     ts-dedent "^2.2.0"
 
@@ -2916,28 +2916,28 @@
   resolved "https://registry.yarnpkg.com/@storybook/icons/-/icons-2.2.0.tgz#a65e846a7af18f6b4d6d2b43aa9e14f3dbb990cc"
   integrity sha512-FpUB/xizIrV1ILhCIYFo+TtQNN9YEoLjfcnAW0JtOXL+BcM2aisSysI0B54JMWDnljriXySBHgN6ps4s9lb75A==
 
-"@storybook/preset-react-webpack@11.0.5":
-  version "11.0.5"
-  resolved "https://registry.yarnpkg.com/@storybook/preset-react-webpack/-/preset-react-webpack-11.0.5.tgz#378b08674168f2ec392fb505b8b846e9a263aad0"
-  integrity sha512-CAl7OBYh84OZFhot99NqMzzpXm305S3ztji11xw3qmIpnxzau96x/YU/6bZfC/xwoc7QDjoerTggoSr2KfJ4qw==
+"@storybook/preset-react-webpack@11.0.6":
+  version "11.0.6"
+  resolved "https://registry.yarnpkg.com/@storybook/preset-react-webpack/-/preset-react-webpack-11.0.6.tgz#49a524bf4466258c79250fe94eb090138fe3fd7e"
+  integrity sha512-Ossq62EfjaKwhxxHVAvXzqHXLhAXBmb8yeYrnQC6nYvFzM9mL/gkbnBSOkcAsrxTxvXX96WYvzWbZcup3PSlWA==
   dependencies:
-    "@storybook/core-webpack" "11.0.5"
-    "@storybook/react" "11.0.5"
+    "@storybook/core-webpack" "11.0.6"
+    "@storybook/react" "11.0.6"
     webpack "5"
 
-"@storybook/react-webpack5@11.0.5":
-  version "11.0.5"
-  resolved "https://registry.yarnpkg.com/@storybook/react-webpack5/-/react-webpack5-11.0.5.tgz#e714dddea7a62e86a79e2f145e11bb6d3ccd9e15"
-  integrity sha512-gLeUfvrX516j47FRoDNEV/l0AQuPiVaoL3zQBliOdwummS3xaQ9RBxaNOHsD7dOxYPFnviijKC848QOKBhYfoA==
+"@storybook/react-webpack5@11.0.6":
+  version "11.0.6"
+  resolved "https://registry.yarnpkg.com/@storybook/react-webpack5/-/react-webpack5-11.0.6.tgz#4f3bbf4b4a94fce476f64500603921dd6946d315"
+  integrity sha512-kUqSsYJ123LaVmSqH5/9Bdjuy+SCywOdP7JUCfKljRKlwFiUuOWNdPvw052gtuzPj4lQoKJ/Y4D/Scc/w6yFkA==
   dependencies:
-    "@storybook/builder-webpack5" "11.0.5"
-    "@storybook/preset-react-webpack" "11.0.5"
-    "@storybook/react" "11.0.5"
+    "@storybook/builder-webpack5" "11.0.6"
+    "@storybook/preset-react-webpack" "11.0.6"
+    "@storybook/react" "11.0.6"
 
-"@storybook/react@11.0.5":
-  version "11.0.5"
-  resolved "https://registry.yarnpkg.com/@storybook/react/-/react-11.0.5.tgz#acea7149a82fc014eaaa12b760f7fe05ea56d8eb"
-  integrity sha512-NgLdxWM1mtH8u+kZqsLiQYde4MQPdntd8lXywCTSMwuOJ6rOb144HInPNcLpMAQhsxj9HqHUxrqSojREOMISnw==
+"@storybook/react@11.0.6":
+  version "11.0.6"
+  resolved "https://registry.yarnpkg.com/@storybook/react/-/react-11.0.6.tgz#b71fbc1f4200d623e6608144ec08e4170f6a5927"
+  integrity sha512-7Up+fnH2grCPyGt4vxA9Y7p/D76Ev8dPW76aHotppjs2H6obyPlCLF18QM4dJ0vyQkvRErkYaeubvViEhl1vUA==
 
 "@testing-library/dom@10.4.2":
   version "10.4.2"
@@ -8289,10 +8289,10 @@ stop-iteration-iterator@^1.1.0:
     es-errors "^1.3.0"
     internal-slot "^1.1.0"
 
-storybook@11.0.5:
-  version "11.0.5"
-  resolved "https://registry.yarnpkg.com/storybook/-/storybook-11.0.5.tgz#ea26701e3696452a1f94a666702c36212c4bad1d"
-  integrity sha512-Qiz/9POV4OBDEPXPVE7KgRVKThXiqRZPiJ8JNyZgYqoTDb/kaNWB5xfviUUqG3E4UoIXuE+fsAgq5qutDdH0xw==
+storybook@11.0.6:
+  version "11.0.6"
+  resolved "https://registry.yarnpkg.com/storybook/-/storybook-11.0.6.tgz#78b9a032c60b137eec434c5b4ee2a975ac49e54f"
+  integrity sha512-aJkDVeXiFmxhNFdlR7XpMg4wHycbTM8Pjn3DFK+s/e3Hh1Y6gj6XjYCNVSQj0SRsTabGAzJKFdrswvxe9uBMqA==
   dependencies:
     "@storybook/global" "^5.0.0"
     "@storybook/icons" "^2.0.2"
