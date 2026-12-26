@@ -91,7 +91,7 @@
 		"rollup-plugin-peer-deps-external": "2.2.4",
 		"rollup-plugin-postcss": "4.0.2",
 		"storybook": "11.1.0",
-		"ts-jest": "29.4.15",
+		"ts-jest": "29.4.16",
 		"typescript": "6.0.3"
 	},
 	"peerDependencies": {
