@@ -18,15 +18,20 @@ const ASSOCIATION_ICONS = [
 
 export type YGOCardPreviewProps = {
 	card: SKCCard
+	/** which of the image host's art sizes to load - a larger preview can ask for lg */
+	imageSize?: 'lg' | 'md' | 'sm' | 'x-sm' | 'tn'
 }
 
 /*
  * Card glancable preview a user can see to get basic info before clicking it
  */
-const YGOCardPreview: FC<YGOCardPreviewProps> = ({ card }) => {
-	const showDefaultArt = useCallback((event: SyntheticEvent<HTMLImageElement>) => {
-		event.currentTarget.src = 'https://images.thesupremekingscastle.com/cards/md/default-card-image.jpg'
-	}, [])
+const YGOCardPreview: FC<YGOCardPreviewProps> = ({ card, imageSize = 'md' }) => {
+	const showDefaultArt = useCallback(
+		(event: SyntheticEvent<HTMLImageElement>) => {
+			event.currentTarget.src = `https://images.thesupremekingscastle.com/cards/${imageSize}/default-card-image.jpg`
+		},
+		[imageSize],
+	)
 
 	const color = card.cardColor?.toLowerCase()
 	const type = card.monsterType ?? card.cardColor
@@ -34,7 +39,7 @@ const YGOCardPreview: FC<YGOCardPreviewProps> = ({ card }) => {
 
 	return (
 		<div className='ygo-card-preview'>
-			<img className='ygo-card-preview__art' src={`https://images.thesupremekingscastle.com/cards/md/${card.cardID}.jpg`} alt='' onError={showDefaultArt} />
+			<img className='ygo-card-preview__art' src={`https://images.thesupremekingscastle.com/cards/${imageSize}/${card.cardID}.jpg`} alt='' onError={showDefaultArt} />
 			<Typography variant='h6' component='p' className='ygo-card-preview__name'>
 				{card.cardName}
 			</Typography>

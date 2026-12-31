@@ -2,7 +2,7 @@
 // reads the stylesheets to check their colours stay in step with the card frame and atk/def styles
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { render, screen } from '@testing-library/react'
+import { fireEvent, render, screen } from '@testing-library/react'
 import React from 'react'
 import YGOCardPreview from '../YGOCardPreview'
 
@@ -22,6 +22,15 @@ describe('Card preview', () => {
 		expect(screen.getByText('Dark Magician')).toBeInTheDocument()
 		expect(screen.getByText('The ultimate wizard.')).toBeInTheDocument()
 		expect(screen.getByRole('presentation')).toHaveAttribute('src', 'https://images.thesupremekingscastle.com/cards/md/46986414.jpg')
+	})
+
+	it('loads the art at the requested image size, falling back to the default art at that size', () => {
+		render(<YGOCardPreview card={{ cardID: '46986414', cardName: 'Dark Magician', cardEffect: '', cardColor: 'normal' } as SKCCard} imageSize='lg' />)
+
+		const art = screen.getByRole('presentation')
+		expect(art).toHaveAttribute('src', 'https://images.thesupremekingscastle.com/cards/lg/46986414.jpg')
+		fireEvent.error(art)
+		expect(art).toHaveAttribute('src', 'https://images.thesupremekingscastle.com/cards/lg/default-card-image.jpg')
 	})
 
 	it('shows a monster full type as one chip coloured by its card frame', () => {
